@@ -127,4 +127,4 @@ git remote add origin https://github.com/YOUR_USERNAME/sales-dashboard-next15.gi
 git push -u origin main
 ```
 
-Replace `YOUR_USERNAME` with your GitHub username.
+Replace `sandeep kumar` with your GitHub sandeepsagar18.
